@@ -17,6 +17,6 @@ The upshot of this is two-fold:
 
 What's the biggest missing piece of Agile? Sprint boards? Iterations? Pair programming? 
 
-We think it's the last part of the last "principle" of Agile Software Development: [1](http://agilemanifesto.org/principles.html(
+We think it's the last part of the last "principle" of Agile Software Development: [1](http://agilemanifesto.org/principles.html)
 
-"At regular intervals, the team reflects on how to become more effective, *then tunes and adjusts its behavior accordingly.*"
+"At regular intervals, the team reflects on how to become more effective, **then tunes and adjusts its behavior accordingly.**"
