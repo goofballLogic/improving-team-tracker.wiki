@@ -5,4 +5,10 @@
 
 # As software developers, why should we care about performance?
 
-Seasoned software developers know that the word "performance" often denotes a measurement of some sort which has been defined by a manager in a well meaning but misguided attempt to troubleshoot problems with software product delivery. Problems in delivery often increase exponentially as quality is compromised by a lack of technical leadership, or in an attempt to ameliorate short-term deadline concerns.
+Seasoned software developers know that the word "performance" often denotes a measurement of some sort which has been defined by a manager in a well meaning but misguided attempt to troubleshoot problems with software product delivery. 
+
+Problems in delivery often increase exponentially as quality is compromised by a lack of technical leadership, or in an attempt to ameliorate concerns about short-term deadlines. These problems are particularly insidious due to a lack of insight into the long-term implications of short-term tactics.
+
+The upshot of this is two-fold:
+1. We need to track our performance, because our understanding as software development professionals is critical to picking the right indicators.
+2. By reporting progress and identifying problems, we give non-technical managers a good source of data when making difficult decisions about troubleshooting a failing project or team.
