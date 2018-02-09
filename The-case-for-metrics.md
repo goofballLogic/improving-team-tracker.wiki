@@ -8,6 +8,6 @@ When you're buried in the intricate detail, it's hard to think about the big pic
 
 In a recent article for the American Psychological asociation ["Does Monitoring Goal Progress Promote Goal Attainment? A Meta-Analysis of the Experimental Evidence"](http://dx.doi.org/10.1037/bul0000025) the authors conclusion included:
 
-# "progress monitoring has a robust effect on goal attainment"
+> "progress monitoring has a robust effect on goal attainment"
 
 furthermore they also noted that they: "found that monitoring progress in public and physically recording progress had larger effects on goal attainment than monitoring that was done in private and not recorded."
