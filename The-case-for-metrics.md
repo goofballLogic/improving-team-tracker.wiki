@@ -6,7 +6,13 @@ In a recent article, about high performance teams, Carl Wiese and Ron Ricci - bo
 
 # The macro-micro impedence mismatch
 
-When you're buried in the intricate detail, it's hard to think about the big picture. Metrics help you by mapping the overall picture down to manageable size: https://github.com/goofballLogic/improving-team-tracker/wiki/Big-picture---Little-picture
+When you're buried in the intricate detail, it's hard to think about the big picture. Metrics help you by mapping the overall picture down to manageable size.
+
+Good teams include people whose job is to keep an eye on the big picture who work hand-in-hand with those whose focus is elsewhere. However, in the drive to meet deadlines, it's all too easy for everyone to stay immersed in the technical detail, only coming up for air to watch the launch date whoosh past.
+
+If you experience this problem, metrics are your friend. In particular, time series and trend metrics are important for quickly regaining sight of overall progress. Having this data at your fingertips allows your mind to assess overall progress using the same modes of thinking as you use for the lower level tasks, which eases the strain associated with shifting mindsets while handling heavy workloads.
+
+A good analogy is that of being unable to "see the forest for the trees". Deep in the midst of the trees, metrics provide you with a view of the forest that doesn't require you to leave it.
 
 # Academic studies
 
