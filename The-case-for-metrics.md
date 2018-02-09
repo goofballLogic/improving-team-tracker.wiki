@@ -8,3 +8,7 @@ In a recent article for the American Psychological asociation ["Does Monitoring 
 
 furthermore they also noted that they: "found that monitoring progress in public and physically recording progress had larger effects on goal attainment than monitoring that was done in private and not recorded."
 
+# The macro-micro impedence mismatch
+
+When you're buried in the intricate detail, it's hard to think about the big picture. Metrics help you by mapping the overall picture down to manageable size: https://github.com/goofballLogic/improving-team-tracker/wiki/Big-picture---Little-picture
+
