@@ -23,6 +23,6 @@ We think it's the last part of the last "principle" of Agile Software Developmen
 
 The real power of Agile can only be realised if the team is improving itself over time. But, that's by no means an easy trick to pull off. Many businesses see development teams as a vehicle for delivering software - limited by the amount of money available to invest in hiring and motivating engineers. The idea that a team can autonomously improve itself over time sounds like it's too good to be true. Restructuring and time management techniques are sometimes tried. Teams are distrupted by attempts to reconfigure assignments.
 
-What if you could demonstrate that your team is a cohesive, self-improving unit? That would go a long way to establishing trust in the value and reliability of your team as a longer-term part of the company. Our software is designed to do just that:
+What if you could demonstrate that your team is a cohesive, self-improving unit? That would go a long way to establishing trust in the value and reliability of your team as a longer-term part of the company. Our software is designed to assist in achieving that vision by helping to:
 1. Measure improvement over time
 1. Communicate the good (and the bad) effectively
