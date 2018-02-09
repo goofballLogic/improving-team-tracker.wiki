@@ -1,1 +1,1 @@
-This wiki details is a workspace for project development
+This wiki is a workspace for project development
