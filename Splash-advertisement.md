@@ -12,3 +12,13 @@ Problems in delivery often increase exponentially as quality is compromised by a
 The upshot of this is two-fold:
 1. We need to track our performance, because our understanding as software development professionals is critical to picking the right indicators.
 2. By reporting progress and identifying problems, we give non-technical managers a good source of data when making difficult decisions about troubleshooting a failing project or team.
+
+# Hello you Agile people
+
+What's the biggest missing piece of Agile? Sprint boards? Iterations? Pair programming? 
+
+We think it's the last part of the last "principle" of Agile Software Development:
+
+"At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly."[*][agile-principle-last]
+
+[agile-principle-last]: http://agilemanifesto.org/principles.html 
