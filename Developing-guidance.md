@@ -10,6 +10,22 @@
 1. Team lead / Scrummaster types
 1. Traditional management roles (e.g. Dev Manager)
 
-# The case for metrics
+# Skeleton
 
-1. Simple lay-person terms
+1. Splash advertisement
+    1. Splash quote about gameification
+    1. Why we need to motivate our software teams
+    1. For the agile teams - give your retros teeth!
+1. The case for metrics
+    1. Splash quote about metrics for motivation
+    1. Metrics about the use of metrics
+    1. Big picture / Little picture
+    1. Quotes from and links to academic texts / management texts
+1. Agile and Scrum
+    1. Goals of and problems with retrospectives
+    1. Give your retrospectives teeth
+    1. Setting expectations
+1. How this product works
+    1. Setting up a team
+    1. Recording metrics
+    1. Data storage and privacy
