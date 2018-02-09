@@ -6,7 +6,5 @@ In a recent article for the American Psychological asociation ["Does Monitoring 
 
 # "progress monitoring has a robust effect on goal attainment"
 
-furthermore they also note:
-
-"We also found that monitoring progress in public and physically recording progress had larger effects on goal attainment than monitoring that was done in private and not recorded."
+furthermore they also noted that they: "found that monitoring progress in public and physically recording progress had larger effects on goal attainment than monitoring that was done in private and not recorded."
 
