@@ -1,6 +1,6 @@
 In a recent article, about high performance teams, Carl Wiese and Ron Ricci - both senior leaders at Cisco - listed some characteristics, one which was:
 
-| "Everyone understands both team and individual performance goals and knows what is expected."
+> "Everyone understands both team and individual performance goals and knows what is expected."
 
 # The macro-micro impedence mismatch
 
