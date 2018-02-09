@@ -3,7 +3,7 @@
 
 "If you can't measure it, you can't improve it." - P. Drucker
 
-# As software developers, why should we care about performance?
+# As software developers, why should we care about productivity?
 
 Seasoned software developers know that the word "performance" often denotes a measurement of some sort which has been defined by a manager in a well meaning but misguided attempt to troubleshoot problems with software product delivery. 
 
