@@ -5,7 +5,7 @@
 
 # As software developers, why should we care about productivity?
 
-Seasoned software developers know that the word "performance" often denotes a measurement of some sort which has been defined by a manager in a well meaning but misguided attempt to troubleshoot problems with software product delivery. 
+Seasoned software developers know that the word "productivity" often denotes a measurement of some sort which has been defined by a manager in a well meaning but misguided attempt to troubleshoot problems with software product delivery. 
 
 Problems in delivery often increase exponentially as quality is compromised by a lack of technical leadership, or in an attempt to ameliorate concerns about short-term deadlines. These problems are particularly insidious due to a lack of insight into the long-term implications of short-term tactics.
 
