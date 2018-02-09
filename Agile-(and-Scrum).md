@@ -1,0 +1,17 @@
+# The Retrospective
+
+These days, "Agile" and "Scrum" have become somewhat synonymous in various contexts. Nevertheless, self-reflection and the practice of adjusting team behaviour is key to most endeavours in life. Neither Scrum nor Agile can claim to have invented this practice.
+
+The Scrum Methodology (http://scrummethodology.com/) is perhaps the most in-vogue codification of this practice in the form of its "Sprint Retrospective meeting":
+
+> Each Sprint ends with a retrospective. At this meeting, the team reflects on its own process. They inspect their behaviour and take action to adapt it for future Sprints. [*](https://www.collab.net/sites/default/files/uploads/CollabNet_scrumreferencecard.pdf)
+
+Given this, one would expect constant improvement to be characteristic of most "Agile" teams. However, the truth is that many fail to achieve this goal.
+
+Sometimes this is due to problems with motivation. Often the team doesn't feel ownership over their own process, or feels that essential problems are discounted by persons outside the team who control work assignments and prioritisation.
+
+However, teams need to accept that attributing blame to people outside the team is rarely helpful, and that there is much a team can do to improve their situation, even when the context is far from ideal. Sometimes the team is at fault.
+
+# Give your Retrospectives teeth
+
+If you're going to make real improvements, 
