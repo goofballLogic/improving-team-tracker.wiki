@@ -1,2 +1,1 @@
-Welcome to the improving-team-tracker wiki!
-Guidance
+This wiki details is a workspace for project development
