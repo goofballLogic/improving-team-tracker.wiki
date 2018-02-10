@@ -14,4 +14,4 @@ However, teams need to accept that attributing blame to people outside the team 
 
 # Give your Retrospectives teeth
 
-If you're going to make real improvements, 
+If you're going to make real improvements, you need to start getting real about changes. It's no thinking up improvements and then ignoring them. You need a way to track progress from sprint to sprint - some way to quantify how well we're practicing what we've said we'll do to improve. Our product works by giving your retrospectives the teeth they need to have an affect. Its a habit which doesn't need software, but software can help you develop the habit.
