@@ -4,6 +4,8 @@ In a recent article, about high performance teams, Carl Wiese and Ron Ricci - bo
 
 > "Everyone understands both team and individual performance goals and knows what is expected."
 
+Sales teams have known this for years. Software development is very different, but accountability still has an important role to play.
+
 # The macro-micro impedence mismatch
 
 When you're buried in the intricate detail, it's hard to think about the big picture. Metrics help you by mapping the overall picture down to manageable size.
