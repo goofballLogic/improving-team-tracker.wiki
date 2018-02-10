@@ -15,3 +15,9 @@ However, teams need to accept that attributing blame to people outside the team 
 # Give your Retrospectives teeth
 
 If you're going to make real improvements, you need to start getting real about changes. It's no good thinking up improvements and then ignoring them. You need a way to track progress from sprint to sprint - some way to quantify how well we're practicing what we've said we'll do to improve. Our product works by giving your retrospectives the teeth they need to have an affect. Its a habit which doesn't need software, but software can help you develop the habit.
+
+# Setting expectations
+
+Some developers assume that they're doing ok and don't realise that they've stopped pulling their weight. Others can be so naturally driven that they ignore the need of us mere mortals to discuss expectations and agree goals. Good communication, and shared commitment, are at the core of "Agile" philosophy, and if you're doing Agile, communication should be your primary tool.
+
+With our product, the team decide by consensus the types of behaviour which should be encouraged (or discouraged), and assign points accordingly. This makes the team the arbiter of how they want to achieve their business goals, and helps people of varying levels of drive and motivation start share a set of expectations.
