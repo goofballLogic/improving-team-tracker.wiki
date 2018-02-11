@@ -16,10 +16,16 @@ Your team, and your teams' goals are the central concepts which this product hel
 
 ## What if there's no change?
 If you notice that a team isn't able to implement the changes needed to become high-performing, there are a number of places to look. The team itself is likely to identify circumstances which might be holding it back. Common examples include:
+
+
 * We have no control over how we do our work, so we can change things for the better
 * The business is placing us in an impossible situation - all we're doing is trying to survive
+
+
 However, you may also hear things like:
 * Some people need to be told to pull their weight
+
+
 _or even_
 * As long as X is on the team, nothing's going to change
 
