@@ -18,6 +18,6 @@ If you're going to make real improvements, you need to start getting real about 
 
 # Setting expectations
 
-Some developers assume that they're doing ok and don't realise that they've stopped pulling their weight. Others can be so naturally driven that they ignore the need of us mere mortals to discuss expectations and agree goals. Good communication, and shared commitment, are at the core of "Agile" philosophy, and if you're doing Agile, communication should be your primary tool.
+Some developers assume that they're doing ok and don't realise that they've stopped pulling their weight. Others can be so naturally driven that they ignore the needs of us mere mortals to discuss expectations and agree goals. Good communication, and shared commitment, are at the core of "Agile" philosophy, and if you're doing Agile, communication should be your primary tool.
 
 With our product, the team decide by consensus the types of behaviour which should be encouraged (or discouraged), and assign points accordingly. This makes the team the arbiter of how they want to achieve their business goals, and helps people of varying levels of drive and motivation start share a set of expectations.
