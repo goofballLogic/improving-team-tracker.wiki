@@ -25,7 +25,7 @@ Note: if you approach scoring from the perspective of the team member, don't fal
 
 | | |
 |---|---|
-| Of course, not everyone likes to be structured about things. If establishing a menu of fixed behaviours seems overly draconian, you can simply allocate points with a custom description, unlinked to any menu item. This approach can be more effective when you're working with an experienced team who have a lower threshold for mind-control ;) | ![Picture showing bespoke one-off scoring](http://via.placeholder.com/400x300) |
+| Of course, not everyone likes to be structured about things. If establishing a menu of fixed behaviours seems overly draconian, you can simply allocate points with a custom description, unlinked to any menu item. This approach can be more effective when you're working with an experienced team who have a lower threshold for "mind-control" ; ) | ![Picture showing bespoke one-off scoring](http://via.placeholder.com/400x300) |
 
 ## What if there's no change?
 If you notice that a team isn't able to implement the changes needed to become high-performing, there are a number of places to look. The team itself is likely to identify circumstances which might be holding it back. Common examples include:
