@@ -29,4 +29,4 @@ However, you may also hear things like:
 _or even_
 * As long as X is on the team, nothing's going to change
 
-Lets be honest for a minute - as software developers, we're often overconfident in our own analysis, especially when it comes to problems in accomplishing our goals. We need to be open and honest about what our gut tells us, and then apply a reasonable level of skeptical analysis so that we identify the real issues which may be holding us back. And remember, we don't always share the same goals. Just because our particular goals aren't achieved doesn't mean the work has been a waste of time.
+Lets be honest for a minute - as software developers, we're often overconfident in our own analysis, especially when it comes to troubleshooting performance. We need to be open and honest about what our gut tells us, and then apply a reasonable level of skeptical analysis so that we identify the real issues which may be holding us back. And remember, we don't always share the same goals. Just because our particular goals aren't achieved doesn't mean the work has been a waste of time.
