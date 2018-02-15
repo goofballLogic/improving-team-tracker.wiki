@@ -16,6 +16,13 @@ Your team, and your teams' goals are the central concepts which this product hel
  
 Aside: Points have no inherent meaning except in relation to each other, and are only useful to illustrate trends over time. If that sounds familiar, then you too may use Story Points (or T-shirt sizes) to estimate user stories for Agile iteration planning. For this reason, you can't directly compare one team's score against another (and to do so would be counter productive). Instead, you need to look at the rate of change over time, which illustrates if a team is improving (or not) over time.
 
+| | |
+|---|---|
+| When you pick a score from the menu, you get select team members to score negatively or positively against the particular behaviour. Note that there's no sliding scale - you can score the points agreed, or not at all. This is similar to the Agile concept of "Done" - a pre-agreed threshold which establishes a well understood goal. | ![Picture showing menu scoring](http://via.placeholder.com/400x300) |
+| ![Picture showing member-based scoring](http://via.placeholder.com/400x300) | You can also approach the scoring process from the other perspective - scoring one team member against all the behaviours currently in the score menu. |
+
+Note: if you're going to do this you need to make sure you don't fall into the trap of allocating the same number of menu items to each team member in an attempt to placate individuals!
+
 ## What if there's no change?
 If you notice that a team isn't able to implement the changes needed to become high-performing, there are a number of places to look. The team itself is likely to identify circumstances which might be holding it back. Common examples include:
 
